@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DareDevilRiders - Future Tours</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation Section -->
+  <section aria-label="Primary Navigation">
+    <div class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/images/Riders-logo.png" alt="DareDevilRiders Logo" />
+          DareDevilRiders
+        </a>
+        <button class="navbar-toggler" type="button" 
+          data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" 
+          aria-controls="navbarNavDropdown" aria-expanded="false" 
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" 
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Tours
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="pasttours.html">Past Tours</a></li>
+                <li><a class="dropdown-item" href="futuretours.html">Future Tours</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+            <li class="nav-item"><a class="nav-link" href="register.html">Registration</a></li>
+            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Future Tours Table Section -->
+  <section aria-label="Future Tours Table">
+    <h2 style="color: var(--highlight-color); text-align:center; margin-bottom: 1rem;">Future Tours</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Tour Name</th>
+          <th>Tour Date</th>
+          <th>Tour Location</th>
+          <th>Tour Itinerary</th>
+          <th>Tour Package</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Example Row 1 -->
+        <tr>
+          <td>Darjeeling to Sikkim</td>
+          <td>Dec 1-12, 2025</td>
+          <td>Darjeeling , India </td>
+          <td>
+            <details>
+              <summary>View Itinerary</summary>
+              <p>Day 1-3: Darjeeling, West Sikkim, and South Sikkim.<br>Day 4-9: North Sikkim Adventure<br>Day 10-12: Return journey.</p>
+            </details>
+          </td>
+          <td>Premium Package</td>
+        </tr>
+        <!-- Example Row 2 -->
+        <tr>
+          <td>Western Arunachal Pradesh</td>
+          <td>Feb 15-25, 2026</td>
+          <td>Arunachal Pradesh, India</td>
+          <td>
+            <details>
+              <summary>View Itinerary</summary>
+              <p>Day 1-4: The Tawang Circuit (Monasteries & High Passes).<br>Day 5-10: The Central Arunachal Loop (Ziro, Aalo, Mechuka).<br>Day 11-12: The Eastern Fringe & Return (Anini, Mayudia, & Departure).</p>
+            </details>
+          </td>
+          <td>Standard Package</td>
+        </tr>
+        <!-- Example Row 3 -->
+        <tr>
+          <td>Shillong to Cherrapunji</td>
+          <td>Mar 10-20, 2026</td>
+          <td>Shillong, India </td>
+          <td>
+            <details>
+              <summary>View Itinerary</summary>
+              <p>Day 1-5: Shillong and Surrounding Areas.<br>Day 6-9: Cherrapunji (Sohra) Exploration.<br>Day 10: Mawlynnong, Dawki, and Return.</p>
+            </details>
+          </td>
+          <td>Luxury Package</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Image Marquee Section -->
+  <section aria-label="Image Marquee">
+    <div class="marquee-content" aria-hidden="true">
+      <img src="assets/images/Forest.jpeg" alt="Forest" class="marquee-image rounded" />
+      <img src="assets/images/River.jpeg" alt="River" class="marquee-image circle" />
+      <img src="assets/images/Mountain.jpeg" alt="Mountain" class="marquee-image ellipse" />
+      <img src="assets/images/Lake.jpeg" alt="Lake" class="marquee-image rounded" />
+      <img src="assets/images/Waterfall.jpeg" alt="Waterfall" class="marquee-image circle" />
+      <img src="assets/images/Nature.jpeg" alt="Nature" class="marquee-image ellipse" />
+      <img src="assets/images/Forest2.avif" alt="Forest" class="marquee-image rounded" />
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    Developed By: Amol Gorakhnath Shejul..
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+
+:root {
+  --primary-bg: #0d0d0d;              
+  --secondary-bg: #1e1e1e;            
+  --accent-color: #e63946;             
+  --highlight-color: #ffb703;        
+  --text-color: #f8f9fa;               
+  --navbar-footer-bg: #121212;        
+  --hover-color: #ef233c;              
+}
+
+/* Global Body Styles */
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+/* Navbar Styles */
+section[aria-label="Primary Navigation"] {
+  background-color: var(--navbar-footer-bg);
+}
+a.nav-link, .navbar-brand {
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+a.nav-link:hover, .navbar-brand:hover, .dropdown-menu a:hover {
+  color: var(--hover-color);
+}
+.navbar-toggler {
+  border-color: var(--highlight-color);
+}
+.navbar-toggler-icon {
+  filter: invert(100%);
+}
+
+/* Footer Styles */
+footer {
+  background-color: var(--navbar-footer-bg);
+  color: var(--text-color);
+  padding: 15px 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  border-top: 1px solid var(--highlight-color);
+  margin-top: auto; 
+}
+
+/* Carousel Section (Index Page) */
+section[aria-label="Main Adventures Carousel"] {
+  background-color: var(--secondary-bg);
+  padding: 1rem 0;
+  flex-grow: 1;  
+}
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+  width: 100%;
+  background-color: var(--secondary-bg);
+}
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 5px;
+}
+.carousel-caption h5 {
+  color: var(--highlight-color);
+  font-weight: 700;
+}
+.carousel-caption p {
+  color: var(--text-color);
+}
+
+/* Login Form Section */
+section[aria-label="Login Form"] {
+  background-color: var(--secondary-bg);
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+form.login-form {
+  background-color: var(--primary-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--accent-color);
+  max-width: 400px;
+  width: 100%;
+}
+form.login-form h2 {
+  color: var(--highlight-color);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+input[type="text"], input[type="password"] {
+  background-color: var(--secondary-bg);
+  border: 1.5px solid var(--highlight-color);
+  color: var(--text-color);
+  padding: 0.5rem;
+  border-radius: 5px;
+  width: 100%;
+  transition: border-color 0.3s;
+}
+input[type="text"]:focus, input[type="password"]:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 5px var(--accent-color);
+}
+.form-check-label {
+  color: var(--text-color);
+}
+.btn-login {
+  background-color: var(--highlight-color);
+  color: var(--primary-bg);
+  width: 100%;
+  padding: 0.6rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+}
+.btn-login:hover {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+}
+.register-link {
+  display: block;
+  margin-top: 1rem;
+  text-align: center;
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+.register-link:hover {
+  color: var(--hover-color);
+  text-decoration: underline;
+}
+
+/* Registration Form Section */
+section[aria-label="Registration Form"] {
+  background-color: var(--secondary-bg);
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+form.registration-form {
+  background-color: var(--primary-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--accent-color);
+  max-width: 500px;
+  width: 100%;
+}
+form.registration-form h2 {
+  color: var(--highlight-color);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+input[type="number"], input[type="email"], input[type="date"], textarea {
+  background-color: var(--secondary-bg);
+  border: 1.5px solid var(--highlight-color);
+  color: var(--text-color);
+  padding: 0.5rem;
+  border-radius: 5px;
+  width: 100%;
+  transition: border-color 0.3s;
+  resize: vertical;
+}
+input[type="number"]:focus, input[type="email"]:focus, input[type="date"]:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 5px var(--accent-color);
+}
+.gender-group {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+.btn-submit {
+  background-color: var(--highlight-color);
+  color: var(--primary-bg);
+  width: 100%;
+  padding: 0.7rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+.btn-submit:hover {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+}
+
+/* Past Tours Table Section */
+section[aria-label="Past Tours Table"] {
+  background-color: var(--secondary-bg);
+  flex-grow: 1;
+  padding: 2rem 1rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--primary-bg);
+  box-shadow: 0 0 10px var(--accent-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--highlight-color);
+  vertical-align: middle;
+}
+th {
+  background-color: var(--navbar-footer-bg);
+  color: var(--highlight-color);
+  font-weight: 600;
+}
+tr:hover {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+  cursor: default;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--highlight-color);
+}
+details > p {
+  margin: 10px 0 0;
+  color: var(--text-color);
+}
+img.tour-image {
+  max-width: 150px;
+  border-radius: 6px;
+  border: 2px solid var(--highlight-color);
+}
+
+/* Future Tours Table and Marquee Section */
+section[aria-label="Future Tours Table"] {
+  background-color: var(--secondary-bg);
+  flex-grow: 1;
+  padding: 2rem 1rem;
+}
+section[aria-label="Image Marquee"] {
+  background-color: var(--secondary-bg);
+  padding: 1rem 0;
+  white-space: nowrap;
+  overflow: hidden;
+  position: relative;
+}
+.marquee-content {
+  display: inline-block;
+  animation: marquee 15s linear infinite;
+}
+.marquee-content:hover {
+  animation-play-state: paused;
+}
+.marquee-image {
+  height: 100px;
+  margin: 0 15px;
+  object-fit: cover;
+  border: 3px solid var(--highlight-color);
+  transition: transform 0.3s ease;
+}
+.circle {
+  border-radius: 50%;
+}
+.rounded {
+  border-radius: 15px;
+}
+.ellipse {
+  border-radius: 50% / 30%;
+}
+.marquee-image:hover {
+  transform: scale(1.2);
+  border-color: var(--accent-color);
+  cursor: pointer;
+}
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* About Us Content Section */
+section[aria-label="About Us Content"] {
+  background-color: var(--secondary-bg);
+  flex-grow: 1;
+  padding: 3rem 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px var(--accent-color);
+}
+h1 {
+  color: var(--highlight-color);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+  margin-bottom: 1.5rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .marquee-image {
+    height: 70px;
+    margin: 0 8px;
+  }
+  table, th, td {
+    font-size: 14px;
+  }
+}

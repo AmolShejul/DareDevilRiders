@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DareDevilRiders - Past Tours</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation Section -->
+  <section aria-label="Primary Navigation">
+    <div class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/images/Riders-logo.png" alt="DareDevilRiders Logo" />
+          DareDevilRiders
+        </a>
+        <button class="navbar-toggler" type="button" 
+          data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" 
+          aria-controls="navbarNavDropdown" aria-expanded="false" 
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" 
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Tours
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="pasttours.html">Past Tours</a></li>
+                <li><a class="dropdown-item" href="futuretours.html">Future Tours</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+            <li class="nav-item"><a class="nav-link" href="register.html">Registration</a></li>
+            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Past Tours Table Section -->
+  <section aria-label="Past Tours Table">
+    <h2 style="color: var(--highlight-color); text-align:center; margin-bottom: 1rem;">Past Tours</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Tour Name</th>
+          <th>Tour Date</th>
+          <th>Tour Location</th>
+          <th>Tour Itinerary</th>
+          <th>Tour's Best Image</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Example Row 1 -->
+        <tr>
+          <td>Manali to Spiti Valley</td>
+          <td>April 10-20, 2023</td>
+          <td>Manali, India</td>
+          <td>
+            <details>
+              <summary>View Itinerary</summary>
+              <p>Day 1-3: Reach Manali and spend some time exploring Manali. <br>Day 4-6: Trek to higher camps.<br>Day 7-10: Summit attempt and descent.</p>
+            </details>
+          </td>
+          <td><img src="assets\images\Manali.jpg" alt="Manali to Spiti Valley" class="tour-image" /></td>
+        </tr>
+        <!-- Example Row 2 -->
+        <tr>
+          <td>Mumbai to Goa</td>
+          <td>Jan 2-10, 2023</td>
+          <td>Mumbai to Goa, Maharashtra</td>
+          <td>
+            <details>
+              <summary>View Itinerary</summary>
+              <p>Day 1-2:  Exploring the Konkan Coast (Maharashtra).<br>Day 3-7: Goa Exploration and Return Journey.<br>Day 8-10:  The Return Journey via the NH48 Highway (with detours) </p>
+            </details>
+          </td>
+          <td><img src="assets\images\Mumbai.jpeg" alt="Sahara Desert Ride" class="tour-image" /></td>
+        </tr>
+        <!-- Example Row 3 -->
+        <tr>
+          <td>Leh to Ladakh</td>
+          <td>June 15-25, 2022</td>
+          <td>Leh, India</td>
+          <td>
+            <details>
+              <summary>View Itinerary</summary>
+              <p>Day 1-4: Leh to Nubra Valley via Khardung La pass.<br>Day 5-8: Explore Nubra Valley, including Hunder sand dunes and the Diskit Monastery. Consider a day trip to Turtuk village.<br>Day 9-10: Umling La to Leh, covering the highest motorable road in the world.</p>
+            </details>
+          </td>
+          <td><img src="assets\images\Ladakh.jpeg" alt="Rocky Mountain Trail" class="tour-image" /></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    Developed By: Amol Gorakhnath Shejul..
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
